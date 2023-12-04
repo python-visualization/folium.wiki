@@ -1,0 +1,14 @@
+- Go on Draft a new release:
+  ![](https://private-user-images.githubusercontent.com/950575/287681284-2c2fe50f-1b69-443e-b587-b9daf4405dd5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTEiLCJleHAiOjE3MDE2OTYwODIsIm5iZiI6MTcwMTY5NTc4MiwicGF0aCI6Ii85NTA1NzUvMjg3NjgxMjg0LTJjMmZlNTBmLTFiNjktNDQzZS1iNTg3LWI5ZGFmNDQwNWRkNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBSVdOSllBWDRDU1ZFSDUzQSUyRjIwMjMxMjA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDIzMTIwNFQxMzE2MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lMjQwYTU1NTU1MjliYWZmMGIyYWFkZWUzMmQ3NWEyMWU0MDJmZTA1NDVlYzVhZmFlNDhhYzhkNzQ2MjM2M2Q3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.MXTpc05z2z0TOHA6TgkaH-Wej1wc4H3Fsy8TBSTJzdg)
+
+- Type the release number with a prefixed v for the tag, like v0.15.2 and vlick on create new tag on publish.
+
+- Use the same number for the release version below.
+
+- Click on the `Generate release notes"
+  - I usually edit that a bit, like removing bot PRs and writing smaller titles.
+  - It can also be nice to separate them in sections like 'Breaking changes', 'New features', 'Improvements', 'Bug fixes', 'Documentation'.
+
+- Click on publish and wait for the GHA to submit the artifacts to PyPI. Conda-forge bots usually picks the release up automatically after ~1 hour and you don't need to do anything there.
+
+![](https://private-user-images.githubusercontent.com/950575/287681979-f55e5eb9-707d-4d89-9950-d409f204607d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTEiLCJleHAiOjE3MDE2OTYwODIsIm5iZiI6MTcwMTY5NTc4MiwicGF0aCI6Ii85NTA1NzUvMjg3NjgxOTc5LWY1NWU1ZWI5LTcwN2QtNGQ4OS05OTUwLWQ0MDlmMjA0NjA3ZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBSVdOSllBWDRDU1ZFSDUzQSUyRjIwMjMxMjA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDIzMTIwNFQxMzE2MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03ODNiNmQxZjM3NTAzODQ3MGUxNWEyOWZmYzIwZDU4OTZmZjEyNTBkYjc1NmQ3NzgzYmUwZGY2Yzg0N2Q0NTM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.UIq0siWdTB2OHfsf5qdV6XOw5xCuUqrWG_0JzzbFlGM)
